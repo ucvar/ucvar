@@ -1,5 +1,7 @@
 <div align="center">
 
+![Профиль](https://raw.githubusercontent.com/ucvar/pictures/main/profile.jpg)
+
 # 😎 Идущий к солнцу по огороду
 
 > "Главное — идти. Даже если по грядкам, с багами и без тестов."
