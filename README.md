@@ -1,3 +1,5 @@
+<div align="center">
+
 # 😎 Идущий к солнцу по огороду
 
 > "Главное — идти. Даже если по грядкам, с багами и без тестов."
@@ -13,19 +15,21 @@
 
 ---
 
-### ⚙️ Мой стек (или как я называю — набор магических заклинаний)
-![Python](https://img.shields.io/badge/-Python-yellow?logo=python)
-![Rust](https://img.shields.io/badge/-Rust-brown?logo=rust)
-![FastAPI](https://img.shields.io/badge/-FastAPI-teal?logo=fastapi)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-blue?logo=postgresql)
-![Git](https://img.shields.io/badge/-Git-orange?logo=git)
+**Экзотические и почти магические языки для настоящих шаманов:**
+![Brainfuck](https://img.shields.io/badge/-Brainfuck-purple)
+![Whitespace](https://img.shields.io/badge/-Whitespace-lightgrey)
+![LOLCODE](https://img.shields.io/badge/-LOLCODE-pink)
+![INTERCAL](https://img.shields.io/badge/-INTERCAL-red)
+
+> "Если язык не ломает голову — он слишком обычный."
 
 ---
 
 ### 🧠 Моя философия программирования
-- Если работает — **не трогай**.  
-- Если не работает — **сделай вид, что это фича**.  
-- Если совсем не работает — **напиши документацию и уйди в отпуск**.  
+- Если работает — **не трогай** (иначе сломается вселенная).  
+- Если не работает — **сделай вид, что это фича** (люди поверят).  
+- Если совсем не работает — **напиши документацию, поставь смайлик и уйди в отпуск**.  
+- Любой баг — это не ошибка, это **невидимая функция для просветления пользователя**.   
 
 ---
 
@@ -43,4 +47,7 @@
 ---
 
 ### ☀️ Девиз
-> “Я не ошибаюсь — я просто создаю неожиданные фичи.”
+> “Я не ошибаюсь — я просто создаю неожиданные фичи.  
+> Если вдруг система ругается — значит, я впереди времени.”
+
+</div>
