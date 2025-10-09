@@ -43,6 +43,7 @@
 
 ### 🐍 GitHub Статистика
 ![Stats](https://github-readme-stats.vercel.app/api?username=ucvar&show_icons=true&theme=gruvbox)
+
 ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ucvar&layout=compact&theme=gruvbox)
 
 ---
