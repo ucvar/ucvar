@@ -10,18 +10,24 @@
 
 ### 💬 Немного обо мне
 Пишу код, как будто спасаю мир,  
-  а на деле просто фиксирую баги, созданные мной же вчера.  
-Люблю **Python** и **Rust**,  
-  потому что они как кофе и чай — разные, но оба бодрят.  
-Иногда делаю вид, что понимаю RegEx.  
+а на деле просто фиксирую баги, созданные мной же вчера.  
+
+Люблю языки, которые **ломают мозг и нервы**, но делают программиста счастливым:  
+**Brainfuck** — потому что писать «+++++[-]» это почти медитация.  
+**Whitespace** — идеально для тех, кто любит прятать смысл между пробелами.  
+**LOLCODE** — когда хочется, чтобы код говорил с тобой на языке мемов.  
+**INTERCAL** — потому что иногда хочется, чтобы компилятор сам насмешил тебя.  
+
+Иногда делаю вид, что понимаю **RegEx**, иногда — что понимаю **Git**, иногда — что понимаю себя. 
 
 ---
 
-**Экзотические и почти магические языки для настоящих шаманов:**
-![Brainfuck](https://img.shields.io/badge/-Brainfuck-purple)
-![Whitespace](https://img.shields.io/badge/-Whitespace-lightgrey)
-![LOLCODE](https://img.shields.io/badge/-LOLCODE-pink)
-![INTERCAL](https://img.shields.io/badge/-INTERCAL-red)
+### **🧙‍♂️ Экзотические и почти магические языки для настоящих шаманов:**
+
+![Brainfuck](https://img.shields.io/badge/Brainfuck-%23FF00FF?logo=brainfuck&logoColor=white)
+![Whitespace](https://img.shields.io/badge/Whitespace-%23FFFFFF?logo=whitespace&logoColor=black)
+![LOLCODE](https://img.shields.io/badge/LOLCODE-%23FF69B4?logo=lolcode&logoColor=white)
+![INTERCAL](https://img.shields.io/badge/INTERCAL-%23FF6347?logo=intercal&logoColor=white)
 
 > "Если язык не ломает голову — он слишком обычный."
 
@@ -36,8 +42,8 @@
 ---
 
 ### 🐍 GitHub Статистика
-![Stats](https://github-readme-stats.vercel.app/api?username=code80&show_icons=true&theme=gruvbox)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=code80&layout=compact&theme=gruvbox)
+![Stats](https://github-readme-stats.vercel.app/api?username=ucvar&show_icons=true&theme=gruvbox)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ucvar&layout=compact&theme=gruvbox)
 
 ---
 
